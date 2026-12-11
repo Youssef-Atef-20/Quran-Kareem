@@ -133,12 +133,7 @@ Full Open Graph tags for rich previews when sharing links on **WhatsApp**, **Fac
 ## 👤 Author
 
 **Youssef Atef** Software Industry and Multimedia Student | Alexandria University  
-🔗 [Github Profile](https://github.com/Youssef-Atef-20)
+🔗 [LinkedIn](https://www.linkedin.com/in/youssefatef20/)
 🔗 [Portfolio](https://youssef-atef-portfolio.vercel.app/)
 
 ---
-
-
-## 📄 License
-
-This project is open source. Feel free to use it, share it, and build upon it.
